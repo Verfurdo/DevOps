@@ -6,7 +6,8 @@
     <img src="https://vuejs.org/images/logo.png" alt="Vue Logo" />
 
     <h2>Vue</h2>
-    <p>Version 1.0</p>
+    <p>Version 1.1</p>
+    <p>Feature branch implementation</p>
   </div>
 </template>
 
